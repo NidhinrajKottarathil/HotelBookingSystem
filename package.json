@@ -1,0 +1,35 @@
+{
+  "name": "hotel-booking-system",
+  "version": "1.0.0",
+  "description": "Hotel Booking System - Full Stack Application",
+  "author": "Nidhin",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "ui",
+    "api"
+  ],
+  "scripts": {
+    "dev:ui": "cd ui && npm run dev",
+    "dev:api": "cd api && npm install && npm run dev",
+    "dev:all": "concurrently \"npm run dev:ui\" \"npm run dev:api\"",
+    "build:ui": "cd ui && npm run build",
+    "build:api": "cd api && npm run build",
+    "build": "npm run build:ui && npm run build:api",
+    "start:ui": "cd ui && npm start",
+    "start:api": "cd api && npm start",
+    "install:all": "npm install && cd ui && npm install && cd ../api && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  },
+  "keywords": [
+    "hotel",
+    "booking",
+    "system",
+    "react",
+    "typescript",
+    "express",
+    "rest-api"
+  ]
+}
